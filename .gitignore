@@ -125,3 +125,14 @@ test-results/
 .cache/
 tmp/
 temp/
+
+# ===========================
+# OpenCode Global Skills (managed separately)
+# ===========================
+# Global skills are stored in ~/.config/opencode/skills/
+# They are set up manually or via setup script, not tracked in git
+
+# ===========================
+# Data downloads (generated)
+# ===========================
+# data/assignment-*/  (tracked via LFS)
